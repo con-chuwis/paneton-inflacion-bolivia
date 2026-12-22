@@ -1,0 +1,15 @@
+Datos derivados, tablas de resultados y textos
+Copyright (c) 2026 Con Chuwis (Lab TecnoSocial)
+
+Los textos de este repositorio, las tablas que produce el código (datos/procesado/, salida/), las tablas propias
+(datos/precios/, datos/prensa/, datos/documentales/, datos/derivados/) y las cifras de referencia (datos/referencia/) se
+publican bajo la licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/deed.es
+
+Atribución sugerida: "Con Chuwis, Lo que el precio del panetón nos enseña sobre la inflación (2026)".
+
+Los archivos de datos/crudo/ son publicaciones del Instituto Nacional de Estadística (INE) de Bolivia y conservan los
+términos de su fuente. Los precios de datos/precios/ se anotaron de las tiendas en línea de Hipermaxi, Amarket y Farmacorp
+y del catálogo de El Ceibo; los de datos/prensa/, de las notas de prensa que se enlazan en cada fila, que conservan sus
+derechos (solo se citan frases cortas). datos/derivados/dolar_paralelo_mensual.csv es un promedio mensual calculado sobre
+la serie de dolarbluebolivia.click, que no se redistribuye.

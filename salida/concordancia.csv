@@ -1,0 +1,46 @@
+"clave","descripcion","unidad","en_el_articulo","valor_referencia","valor_r","diferencia","tolerancia","coincide"
+"hipermaxi600.precio.2018","Precio del panetón tradicional de Hipermaxi, diciembre de 2018 (prensa)","Bs","costaba unos Bs 25",25,25,0,0.5,TRUE
+"hipermaxi600.precio.2026-12","Precio del tradicional de 600 g de Hipermaxi el 22-12-2026 en La Paz, Cochabamba y Santa Cruz","Bs","lo encontramos a Bs 36",36,36,0,0.5,TRUE
+"hipermaxi600.var.2018-2026","Subida del precio del tradicional de Hipermaxi, de diciembre de 2018 a diciembre de 2026","%","Su precio subió 44 %",44,44,0,0.5,TRUE
+"ipc.var.2018-2026","IPC general, variación de noviembre de 2018 a noviembre de 2026","%","subió 55 % ... la canasta 54,6 %",54.5909901575047,54.5909901575047,0,0.05,TRUE
+"ipc.parte.2018-2026","Parte de la subida del IPC de 2018 a 2026 que llegó de noviembre de 2024 a noviembre de 2026","%","Dos tercios de esa subida",66.0746338502408,66.0746338502409,9.9475983006414e-14,0.05,TRUE
+"ipc.var.2018-2024","IPC general, variación de noviembre de 2018 a noviembre de 2024","%","subieron 18,5 % en seis años",18.5201932957125,18.5201932957124,-9.9475983006414e-14,0.05,TRUE
+"ipc.anual.2018-2024","IPC general, promedio anual compuesto de noviembre de 2018 a noviembre de 2024","%","unos 2,9 % al año",2.87236522621583,2.87236522621583,0,0.05,TRUE
+"ipc.var.2024-2026","IPC general, variación de noviembre de 2024 a noviembre de 2026","%","subieron 30,4 % en dos",30.4343047870283,30.4343047870283,0,0.05,TRUE
+"ipc.anual.2024-2026","IPC general, promedio anual compuesto de noviembre de 2024 a noviembre de 2026","%","unos 14,2 % al año",14.2078389547006,14.2078389547006,0,0.05,TRUE
+"ipc.ritmo.veces","Promedio anual de 2024 a 2026 frente al de 2018 a 2024","veces","casi cinco veces más rápido",4.94639011258975,4.94639011258975,0,0.05,TRUE
+"ipc.productos","Productos del IPC con índice y ponderación","productos","397 productos",397,397,0,0.5,TRUE
+"paneton.var.2018-2026","Panetón (IPC), variación de noviembre de 2018 a noviembre de 2026","%","el panetón subió 59,9 %",59.9171334040977,59.9171334040983,6.03961325396085e-13,0.05,TRUE
+"pan.var.2018-2026","Pan corriente (IPC), variación de noviembre de 2018 a noviembre de 2026","%","el pan 52,3 %",52.2568756056401,52.2568756056401,0,0.05,TRUE
+"paneton.var.2025","Panetón (IPC), variación de noviembre de 2024 a noviembre de 2025","%","cuando subió 23,5 % ... el panetón, 23,5 %",23.5162463838028,23.5162463838027,-1.03028696685215e-13,0.05,TRUE
+"ipc.var.2025","IPC general, variación de noviembre de 2024 a noviembre de 2025","%","la canasta 21 %",20.9645889991,20.9645889991,0,0.5,TRUE
+"pan.var.2026","Pan corriente (IPC), variación de noviembre de 2025 a noviembre de 2026","%","subió 39,1 %",39.0670988215483,39.0670988215489,6.03961325396085e-13,0.05,TRUE
+"paneton.var.2026","Panetón (IPC), variación de noviembre de 2025 a noviembre de 2026","%","el panetón subía 4,3 %",4.27400481879696,4.27400481879689,-6.92779167366098e-14,0.05,TRUE
+"ipc.var.2026","IPC general, variación de noviembre de 2025 a noviembre de 2026","%","la canasta 7,8 %",7.82850242892055,7.82850242892055,0,0.05,TRUE
+"ipc.12m.pico","Inflación a 12 meses más alta de la crisis (julio de 2025)","%","la inflación llegó a 24,9 %",24.8566,24.8566451759699,4.51759698982812e-05,0.05,TRUE
+"ipc.12m.1991-05","Inflación a 12 meses de mayo de 1991, el último mes con una mayor que la de julio de 2025","%","24,9 %, la más alta en 34 años, desde mayo de 1991",24.9048380268416,24.9048380268416,0,0.05,TRUE
+"ipc.12m.anios_desde_1991","Años desde mayo de 1991 hasta julio de 2025","años","la más alta en 34 años",34,34,0,0.5,TRUE
+"ipc.12m.2026-07","Inflación a 12 meses, julio de 2026","%","hasta 4,9 % en julio de 2026",4.9286,4.92856204888057,-3.79511194301685e-05,0.05,TRUE
+"ipc.12m.2026-11","Inflación a 12 meses, noviembre de 2026","%","hasta 7,8 % en noviembre",7.8285,7.82850242892055,2.42892055002386e-06,0.05,TRUE
+"ipc.bs100.2024-2025","Lo que costaba Bs 100 en noviembre de 2024, en noviembre de 2025 (IPC)","Bs","costaba Bs 121 un año después",120.9645889991,120.9645889991,0,0.5,TRUE
+"ipc.bs100.2024-2026","Lo que costaba Bs 100 en noviembre de 2024, en noviembre de 2026 (IPC)","Bs","Bs 130 en noviembre de este año",130.434304787028,130.434304787028,0,0.5,TRUE
+"gas.export.2014","Exportaciones de gas natural, 2014 (INE; documento)","millones de USD","6.011 millones de dólares en 2014",6011,6011,0,0.5,TRUE
+"gas.export.2025","Exportaciones de gas natural, 2025, preliminar (INE; documento)","millones de USD","1.082 millones en 2025",1082,1082,0,0.5,TRUE
+"bcb.financiamiento.2025","Financiamiento del BCB al sector público, 2025 (FMI; documento)","% del PIB","6,8 % de todo lo que produce el país",6.8,6.8,0,0.05,TRUE
+"paralelo.pico.2025","Dólar paralelo, promedio mensual más alto (mayo de 2025)","Bs/USD","Bs 16,29",16.29,16.292661,0.0026609999999998,0.005,TRUE
+"insumos.promedio.2025","Siete ingredientes del panetón (IPC), promedio simple de su variación de noviembre de 2024 a noviembre de 2025","%","subieron en promedio 29,9 %",29.8602633060897,29.8602633060898,9.9475983006414e-14,0.05,TRUE
+"ipc.mes.2025-06","IPC general, variación de junio de 2025","%","subieron 5,2 % en un solo mes",5.207,5.20701333500924,1.33350092399454e-05,0.05,TRUE
+"gasolina.precio.antes","Precio de la gasolina especial antes del Decreto Supremo 5503 (documento)","Bs/l","Bs 3,74",3.74,3.74,0,0.005,TRUE
+"gasolina.precio.ds5503","Precio de la gasolina especial fijado por el Decreto Supremo 5503 (documento)","Bs/l","Bs 6,96 el litro",6.96,6.96,0,0.005,TRUE
+"comparador.kg.min","Kilo de panetón entero más barato en las tiendas en línea","Bs/kg","de Bs 53,3",53.3,53.3,0,0.05,TRUE
+"comparador.kg.max","Kilo de panetón entero más caro en las tiendas en línea","Bs/kg","a Bs 201,2",201.2,201.2,0,0.05,TRUE
+"comparador.kg.veces","El kilo más caro frente al más barato","veces","casi cuatro veces el más barato",3.77485928705441,3.77485928705441,0,0.05,TRUE
+"ejemplo.chico.precio","Hipermaxi Santa Cruz, arándanos y nuez de 400 g","Bs","un panetón de Bs 37,5 con 400 gramos",37.5,37.5,0,0.05,TRUE
+"ejemplo.chico.kg","Hipermaxi Santa Cruz, arándanos y nuez de 400 g, precio por kilo","Bs/kg","su kilo cuesta Bs 93,8",93.8,93.8,0,0.05,TRUE
+"ejemplo.grande.precio","Hipermaxi Santa Cruz, tradicional de 750 g","Bs","uno de Bs 40 de 750 gramos",40,40,0,0.5,TRUE
+"ejemplo.grande.kg","Hipermaxi Santa Cruz, tradicional de 750 g, precio por kilo","Bs/kg","el del otro, Bs 53,3",53.3,53.3,0,0.05,TRUE
+"comparador.kg.mediana.nacional","Mediana del kilo de los panetones nacionales","Bs/kg","menos de Bs 73,3 el kilo",73.3,73.3,0,0.05,TRUE
+"comparador.kg.mediana.importado","Mediana del kilo de los panetones importados","Bs/kg","más de Bs 111,9",111.9,111.9,0,0.05,TRUE
+"ceibo.chocolate.bolsa","El Ceibo chocolate con chips, 750 g, bolsa (catálogo de la marca)","Bs","cuesta Bs 56 en bolsa",56,56,0,0.5,TRUE
+"ceibo.chocolate.caja","El Ceibo chocolate con chips, 750 g, caja (catálogo de la marca)","Bs","Bs 64 en caja",64,64,0,0.5,TRUE
+"ceibo.chocolate.hipermaxi_lp","El Ceibo chips de chocolate, 750 g, en Hipermaxi La Paz","Bs","cuesta Bs 70,5",70.5,70.5,0,0.05,TRUE

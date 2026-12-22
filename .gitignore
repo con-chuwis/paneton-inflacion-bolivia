@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+renv/library/
+renv/staging/
+renv/local/
+*.Rcheck/
+# Serie del dólar paralelo que baja captura/dolar_paralelo.R: sus términos no permiten redistribuirla.
+datos/crudo/dolarbluebolivia/

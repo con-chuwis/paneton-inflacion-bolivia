@@ -1,0 +1,272 @@
+{
+  "entradas": [
+    {
+      "ruta": "datos/procesado/ipc_seleccion.csv",
+      "sha256": "83eef57d6c821e6674973265169181111fec69b41fed3f466a20062afd358cce"
+    },
+    {
+      "ruta": "datos/procesado/ipc_general_mensual.csv",
+      "sha256": "5cdccb236c2d9a1d31d56bb8eb68d1d86e166b046fa0fc7a9b98627f99cdb1b2"
+    },
+    {
+      "ruta": "datos/procesado/ipc_noviembre_productos.csv",
+      "sha256": "219dfb5aca6cb7beae8fdfb1feecaa9012490ac4e40e0f2dba372135ecad6745"
+    },
+    {
+      "ruta": "datos/derivados/dolar_paralelo_mensual.csv",
+      "sha256": "fdde66213499e2d3065f8b8af4ebb79826eacae3e355249f88898e670a49ff6a"
+    },
+    {
+      "ruta": "datos/precios/precios_panetones.csv",
+      "sha256": "837567c3df044d499d4abb76d9c55c422bdf2b7fee229904ba4d8c53c8a0e5ac"
+    },
+    {
+      "ruta": "datos/precios/seguimiento_hipermaxi.csv",
+      "sha256": "d105403075740d60989d2a21f9126b662e2aa760d2316953742a111dc6bf4b50"
+    },
+    {
+      "ruta": "datos/precios/hipermaxi_sucursales_2026-11-20.csv",
+      "sha256": "2318cb46dd22826b15f696e7843c245c9966c10001f4f5c91e8c906aa07d8346"
+    },
+    {
+      "ruta": "datos/prensa/precios_prensa.csv",
+      "sha256": "37860ecbecb19df881a7f66c7b8e3818086060ce4df56735862e24859179f102"
+    },
+    {
+      "ruta": "datos/documentales/cifras_documentales.csv",
+      "sha256": "f8af089e1366b9a72300e483268465a3122a214bd3042a926507de36bdbdeff6"
+    }
+  ],
+  "cifras": {
+    "ipc.var.2018-2026": {
+      "valor": 54.5909901575047,
+      "unidad": "%",
+      "nota": "IPC general, nov-2018 a nov-2026"
+    },
+    "ipc.var.2018-2024": {
+      "valor": 18.5201932957124,
+      "unidad": "%",
+      "nota": "IPC general, nov-2018 a nov-2024"
+    },
+    "ipc.var.2024-2026": {
+      "valor": 30.4343047870283,
+      "unidad": "%",
+      "nota": "IPC general, nov-2024 a nov-2026"
+    },
+    "ipc.anual.2018-2024": {
+      "valor": 2.87236522621583,
+      "unidad": "%",
+      "nota": "Promedio anual compuesto, nov-2018 a nov-2024"
+    },
+    "ipc.anual.2024-2026": {
+      "valor": 14.2078389547006,
+      "unidad": "%",
+      "nota": "Promedio anual compuesto, nov-2024 a nov-2026"
+    },
+    "ipc.ritmo.veces": {
+      "valor": 4.94639011258975,
+      "unidad": "veces",
+      "nota": "Cuántas veces más rápido subieron los precios de 2024 a 2026 que de 2018 a 2024"
+    },
+    "ipc.parte.2018-2026": {
+      "valor": 66.0746338502409,
+      "unidad": "%",
+      "nota": "Parte de la subida del IPC de nov-2018 a nov-2026 que llegó de nov-2024 a nov-2026"
+    },
+    "ipc.bs100.2024-2025": {
+      "valor": 120.9645889991,
+      "unidad": "Bs",
+      "nota": "Lo que costaba Bs 100 en nov-2024, en nov-2025"
+    },
+    "ipc.bs100.2024-2026": {
+      "valor": 130.434304787028,
+      "unidad": "Bs",
+      "nota": "Lo que costaba Bs 100 en nov-2024, en nov-2026"
+    },
+    "paneton.var.2018-2026": {
+      "valor": 59.9171334040983,
+      "unidad": "%",
+      "nota": "nov-2018 a nov-2026"
+    },
+    "paneton.var.2025": {
+      "valor": 23.5162463838027,
+      "unidad": "%",
+      "nota": "nov-2024 a nov-2025"
+    },
+    "paneton.var.2026": {
+      "valor": 4.27400481879689,
+      "unidad": "%",
+      "nota": "nov-2025 a nov-2026"
+    },
+    "pan.var.2018-2026": {
+      "valor": 52.2568756056401,
+      "unidad": "%",
+      "nota": "nov-2018 a nov-2026"
+    },
+    "pan.var.2025": {
+      "valor": 8.88738498337029,
+      "unidad": "%",
+      "nota": "nov-2024 a nov-2025"
+    },
+    "pan.var.2026": {
+      "valor": 39.0670988215489,
+      "unidad": "%",
+      "nota": "nov-2025 a nov-2026"
+    },
+    "ipc.var.2025": {
+      "valor": 20.9645889991,
+      "unidad": "%",
+      "nota": "nov-2024 a nov-2025"
+    },
+    "ipc.var.2026": {
+      "valor": 7.82850242892055,
+      "unidad": "%",
+      "nota": "nov-2025 a nov-2026"
+    },
+    "insumos.promedio.2025": {
+      "valor": 29.8602633060898,
+      "unidad": "%",
+      "nota": "Promedio simple de la subida de siete ingredientes del panetón, nov-2024 a nov-2025"
+    },
+    "ipc.12m.pico": {
+      "valor": 24.8566451759699,
+      "unidad": "%",
+      "nota": "Inflación a 12 meses más alta desde 2023 (julio de 2025)"
+    },
+    "ipc.12m.1991-05": {
+      "valor": 24.9048380268416,
+      "unidad": "%",
+      "nota": "Último mes con inflación a 12 meses mayor que la de julio de 2025"
+    },
+    "ipc.12m.anios_desde_1991": {
+      "valor": 34,
+      "unidad": "años",
+      "nota": null
+    },
+    "ipc.12m.2026-07": {
+      "valor": 4.92856204888057,
+      "unidad": "%",
+      "nota": "Inflación a 12 meses, julio de 2026"
+    },
+    "ipc.12m.2026-11": {
+      "valor": 7.82850242892055,
+      "unidad": "%",
+      "nota": "Inflación a 12 meses, noviembre de 2026"
+    },
+    "ipc.mes.2025-06": {
+      "valor": 5.20701333500924,
+      "unidad": "%",
+      "nota": "Variación mensual del IPC, junio de 2025"
+    },
+    "ipc.productos": {
+      "valor": 397,
+      "unidad": "productos",
+      "nota": "Productos del IPC con índice en nov-2024 y nov-2025"
+    },
+    "paralelo.pico.2025": {
+      "valor": 16.292661,
+      "unidad": "Bs/USD",
+      "nota": "Promedio mensual más alto del dólar paralelo (mayo de 2025)"
+    },
+    "hipermaxi600.precio.2018": {
+      "valor": 25,
+      "unidad": "Bs",
+      "nota": "Tradicional de Hipermaxi, dic-2018 (El Deber: entre Bs 25 y 35; 2019: tradicional a Bs 25)"
+    },
+    "hipermaxi600.precio.2026-12": {
+      "valor": 36,
+      "unidad": "Bs",
+      "nota": "Tradicional de 600 g de Hipermaxi, 22-12-2026, en las tres ciudades"
+    },
+    "hipermaxi600.var.2018-2026": {
+      "valor": 44,
+      "unidad": "%",
+      "nota": "Tradicional de Hipermaxi, dic-2018 a dic-2026"
+    },
+    "comparador.kg.min": {
+      "valor": 53.3,
+      "unidad": "Bs/kg",
+      "nota": "Panetones enteros con peso, todas las tiendas y ciudades"
+    },
+    "comparador.kg.max": {
+      "valor": 201.2,
+      "unidad": "Bs/kg",
+      "nota": "Panetones enteros con peso, todas las tiendas y ciudades"
+    },
+    "comparador.kg.veces": {
+      "valor": 3.77485928705441,
+      "unidad": "veces",
+      "nota": "El kilo más caro frente al más barato"
+    },
+    "comparador.kg.mediana.nacional": {
+      "valor": 73.3,
+      "unidad": "Bs/kg",
+      "nota": "Mediana, panetones nacionales"
+    },
+    "comparador.kg.mediana.importado": {
+      "valor": 111.9,
+      "unidad": "Bs/kg",
+      "nota": "Mediana, panetones importados"
+    },
+    "ejemplo.chico.precio": {
+      "valor": 37.5,
+      "unidad": "Bs",
+      "nota": "Hipermaxi arándanos y nuez, 400 g, Santa Cruz"
+    },
+    "ejemplo.chico.kg": {
+      "valor": 93.8,
+      "unidad": "Bs/kg",
+      "nota": "Hipermaxi arándanos y nuez, 400 g, Santa Cruz"
+    },
+    "ejemplo.grande.precio": {
+      "valor": 40,
+      "unidad": "Bs",
+      "nota": "Hipermaxi tradicional, 750 g, Santa Cruz"
+    },
+    "ejemplo.grande.kg": {
+      "valor": 53.3,
+      "unidad": "Bs/kg",
+      "nota": "Hipermaxi tradicional, 750 g, Santa Cruz"
+    },
+    "ceibo.chocolate.bolsa": {
+      "valor": 56,
+      "unidad": "Bs",
+      "nota": "Catálogo de El Ceibo, 20-11-2026"
+    },
+    "ceibo.chocolate.caja": {
+      "valor": 64,
+      "unidad": "Bs",
+      "nota": "Catálogo de El Ceibo, 20-11-2026"
+    },
+    "ceibo.chocolate.hipermaxi_lp": {
+      "valor": 70.5,
+      "unidad": "Bs",
+      "nota": "El Ceibo chips de chocolate, 750 g, Hipermaxi La Paz, 22-12-2026"
+    },
+    "gas.export.2014": {
+      "valor": 6011,
+      "unidad": "MUSD",
+      "nota": "INE, exportaciones según país de destino y producto, 2010-2026 (valor FOB, millones de dólares) (documento)"
+    },
+    "gas.export.2025": {
+      "valor": 1082,
+      "unidad": "MUSD",
+      "nota": "INE, exportaciones según país de destino y producto, 2010-2026 (valor FOB, millones de dólares) (documento)"
+    },
+    "bcb.financiamiento.2025": {
+      "valor": 6.8,
+      "unidad": "% PIB",
+      "nota": "FMI, Bolivia: 2026 Article IV Consultation, Country Report 26/259 (documento)"
+    },
+    "gasolina.precio.antes": {
+      "valor": 3.74,
+      "unidad": "Bs/l",
+      "nota": "Decreto Supremo 5503, 17-12-2025 (documento)"
+    },
+    "gasolina.precio.ds5503": {
+      "valor": 6.96,
+      "unidad": "Bs/l",
+      "nota": "Decreto Supremo 5503, 17-12-2025; el Decreto Supremo 5516 (13-01-2026) lo abrogó y mantuvo el precio (documento)"
+    }
+  }
+}

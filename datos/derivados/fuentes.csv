@@ -1,0 +1,2 @@
+archivo,origen,url,fecha_consulta,sha256_origen,metodo
+dolar_paralelo_mensual.csv,"dolarbluebolivia.click, serie histórica del USDT en bolivianos en el mercado P2P (all.csv)",https://api.dolarbluebolivia.click/v1/chart/all.csv,2026-12-22,d672bba57bfc1a0e1df101953e8974eb6c28dd4aaa10b4d2e048ec7e2de640ae,punto medio entre compra y venta de cada registro; mediana de cada día; promedio de las medianas del mes (R/dolar.R)

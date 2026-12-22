@@ -1,0 +1,21 @@
+Package: panetoninflacionbolivia
+Type: Project
+Title: Lo que el Precio del Panetón Nos Enseña sobre la Inflación, Análisis Reproducible
+Version: 0.1.0
+Description: Reproduce las cifras del artículo de Con Chuwis "Lo que el precio del
+    panetón nos enseña sobre la inflación" (Bolivia, 2026): el índice de precios al
+    consumidor del INE por producto (panetón, pan corriente, ingredientes) y su serie
+    histórica, el dólar paralelo y los precios de los panetones en las tiendas en línea,
+    y las compara con las publicadas. No es un paquete: es un proyecto con un punto de
+    entrada (run.R); este archivo solo declara las dependencias.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: es
+Depends: R (>= 4.4.0)
+Imports:
+    digest,
+    jsonlite,
+    readxl,
+    testthat
+Suggests:
+    renv
