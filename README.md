@@ -1,14 +1,14 @@
 # paneton-inflacion-bolivia
 
 Cálculo reproducible, en R, del artículo de Con Chuwis "Lo que el precio del panetón nos enseña sobre la inflación"
-(se publica en [conchuwis.com](https://conchuwis.com)).
+(publicado el 23-12-2026 en [conchuwis.com/paneton-pan-crisis](https://conchuwis.com/paneton-pan-crisis/)).
 
 El artículo sigue el precio del panetón, el del pan y el de la canasta del índice de precios al consumidor (IPC) del
 Instituto Nacional de Estadística (INE) para ver cuándo se encarecieron los precios en Bolivia, qué empujó la inflación y
 cuánto cuesta el kilo de panetón en las tiendas en línea. Este repositorio trae los archivos del INE con que se hizo, los
 precios anotados de las tiendas y de la prensa, los scripts que calculan cada cifra y una comprobación que compara cada
-cifra recalculada con la publicada. Con los mismos datos, **las 45 cifras del artículo coinciden**
-(40 calculadas a partir de los datos y 5 transcritas de documentos, con su enlace).
+cifra recalculada con la publicada. Con los mismos datos, **las 44 cifras del artículo coinciden**
+(38 calculadas a partir de los datos y 6 transcritas de documentos, con su enlace).
 
 ## Qué encuentra
 
@@ -31,6 +31,9 @@ meses de noviembre de 2024 a noviembre de 2025. El detalle de cada cifra está e
 - **El dólar paralelo** llegó a Bs 16,29 de promedio en mayo de 2025.
 - **El kilo de panetón entero** en las tiendas en línea va de Bs 53,3 a Bs 201,2 (3,8 veces). La mediana de los
   nacionales es Bs 73,3 y la de los importados, Bs 111,9.
+- **Para 2027**, el proyecto de Presupuesto General del Estado y el FMI esperan una inflación de 10,7 % a fin de año. Si
+  el panetón tradicional de Hipermaxi sube como el promedio, costaría unos Bs 40 en la Navidad de 2027 (es un supuesto,
+  no una proyección propia).
 
 ## Correrlo
 
@@ -75,7 +78,7 @@ Rscript run.R                      # el paso 02 recalcula cada mes y lo compara 
 | `datos/prensa/` | Precios de panetones citados por la prensa de 2003 a 2025, con el enlace a cada nota |
 | `datos/documentales/` | Cifras que el artículo toma de documentos (exportaciones de gas, financiamiento del Banco Central, precio de la gasolina, pan de batalla, decomisos), con su fuente, su página y su enlace |
 | `datos/procesado/` | Tablas que producen los scripts (ver abajo) |
-| `datos/referencia/` | `cifras_articulo.csv`: las 45 cifras del artículo, cómo aparecen en el texto, su redondeo y el valor con que se escribieron |
+| `datos/referencia/` | `cifras_articulo.csv`: las 44 cifras del artículo, cómo aparecen en el texto, su redondeo y el valor con que se escribieron |
 | `salida/` | `cifras.json` (cifras recalculadas) y `concordancia.csv` (la comparación) |
 | `tests/testthat/` | Pruebas: manifiesto, IPC, precios, dólar y concordancia |
 
@@ -127,7 +130,7 @@ Rscript run.R                      # el paso 02 recalcula cada mes y lo compara 
 `datos/referencia/cifras_articulo.csv` guarda, para cada cifra del artículo, cómo aparece en el texto, el valor con que se
 escribió y su redondeo. `run.R` recalcula todas y las compara: una cifra coincide si la diferencia no pasa de media unidad
 de la última cifra publicada (0,05 para "23,5 %"; 0,5 para "44 %"; 0,005 para "Bs 16,29") y, redondeada igual, es el
-mismo número. Resultado: 45 de 45. Las pocas diferencias que no son cero vienen de que el cálculo
+mismo número. Resultado: 44 de 44. Las pocas diferencias que no son cero vienen de que el cálculo
 original redondeaba algunas tablas intermedias (el dólar mensual a dos decimales, la inflación a 12 meses a cuatro) y son
 mucho menores que esa tolerancia.
 

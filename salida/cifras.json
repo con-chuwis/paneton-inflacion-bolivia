@@ -34,7 +34,7 @@
     },
     {
       "ruta": "datos/documentales/cifras_documentales.csv",
-      "sha256": "f8af089e1366b9a72300e483268465a3122a214bd3042a926507de36bdbdeff6"
+      "sha256": "29e7ba480b2a3d335f1a14115edfa9b6de3fcc847cf36bca0aff1cb21116d359"
     }
   ],
   "cifras": {
@@ -258,6 +258,11 @@
       "unidad": "% PIB",
       "nota": "FMI, Bolivia: 2026 Article IV Consultation, Country Report 26/259 (documento)"
     },
+    "inflacion.2027.fin": {
+      "valor": 10.7,
+      "unidad": "%",
+      "nota": "Ministerio de Economía y Finanzas Públicas, proyecto de Ley del Presupuesto General del Estado 2027 (PL 003/2026-2027); FMI, Country Report 26/259 (documento)"
+    },
     "gasolina.precio.antes": {
       "valor": 3.74,
       "unidad": "Bs/l",
@@ -267,6 +272,11 @@
       "valor": 6.96,
       "unidad": "Bs/l",
       "nota": "Decreto Supremo 5503, 17-12-2025; el Decreto Supremo 5516 (13-01-2026) lo abrogó y mantuvo el precio (documento)"
+    },
+    "hipermaxi600.precio.2027": {
+      "valor": 39.852,
+      "unidad": "Bs",
+      "nota": "Tradicional de Hipermaxi en dic-2027 si sube como la inflación esperada a fin de año"
     }
   }
 }

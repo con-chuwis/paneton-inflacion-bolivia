@@ -126,6 +126,11 @@ cifra("ceibo.chocolate.hipermaxi_lp", fila("Hipermaxi", "La Paz", "Paneton El Ce
 doc <- leer(ENTRADAS[["documentales"]])
 for (i in which(nzchar(doc$clave))) cifra(doc$clave[i], num(doc$valor[i]), doc$unidad[i], paste0(doc$fuente[i], " (documento)"))
 
+# El tradicional de Hipermaxi en la Navidad de 2027, si sube como la inflación esperada a fin de 2027 (supuesto)
+inf27 <- num(doc$valor[doc$clave == "inflacion.2027.fin"])
+stopifnot(length(inf27) == 1)
+cifra("hipermaxi600.precio.2027", p26 * (1 + inf27 / 100), "Bs", "Tradicional de Hipermaxi en dic-2027 si sube como la inflación esperada a fin de año")
+
 guardar_cifras("salida/cifras.json", entradas = unname(ENTRADAS))
 x <- jsonlite::fromJSON("salida/cifras.json")$cifras
 for (k in names(x)) cat(sprintf("  %-34s %14s %s\n", k, format(round(x[[k]]$valor, 3), big.mark = ".", decimal.mark = ","),
